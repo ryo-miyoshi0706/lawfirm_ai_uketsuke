@@ -1,0 +1,23 @@
+fastapi==0.115.2
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+pydantic==2.9.2
+SQLAlchemy==2.0.36
+alembic==1.13.2
+pandas==2.2.2
+openpyxl==3.1.5
+rapidfuzz==3.9.7
+
+# LINE
+line-bot-sdk==3.13.0
+
+# Google Drive（将来本番用。今はローカルファイル併用）
+google-api-python-client==2.149.0
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
+
+# LLM
+openai==1.46.0
+
+# Optional（Redisセッション化する場合）
+redis==5.0.8
